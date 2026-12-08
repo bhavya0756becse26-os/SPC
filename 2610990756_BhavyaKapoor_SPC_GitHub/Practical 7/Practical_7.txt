@@ -1,0 +1,19 @@
+Subject: Structured Programming Concepts (26CSE0105)
+Student Name: Bhavya Kapoor
+Roll No.: 2610990756
+Group: G-9
+Practical No.: 7
+File(s) Included: Practical_7.c
+
+Aim:
+Implement a program to perform arithmetic , relational, and logical , assignment, increment/decrement, and bitwise operations. Display results clearly.
+
+Concepts Used / Relevant Details:
+1. Arithmetic Operators (+, -, *, /, %).
+2. Relational Operators (>, <, >=, <=, ==, !=).
+3. Logical Operators (&&, ||, !).
+4. Assignment Operators (=, +=, -=, *=, /=).
+5. Increment Operator (++), Decrement Operator (--).
+6. Bitwise Operators (&, |, ^, ~, <<, >>).
+7. printf() Function to display results.
+8. Use of expressions and operators in C.

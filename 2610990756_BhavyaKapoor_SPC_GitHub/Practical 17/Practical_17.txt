@@ -1,0 +1,18 @@
+Subject: Structured Programming Concepts (26CSE0105)
+Student Name: Bhavya Kapoor
+Roll No.: 2610990756
+Group: G-9
+Practical No.: 17
+File(s) Included: Practical_17.c
+
+Aim:
+Write a program to print the 6x6 multiplication table pattern (1 2 3 4 5 6 / 2 4 6 8 10 12 / ... / 6 12 18 24 30 36).
+
+Concepts Used / Relevant Details:
+1. Nested Loops: A loop inside another loop is used to print rows and columns of a pattern.
+2. for Loop: Used to repeat statements for a specified number of iterations.
+3. Outer Loop: Controls the rows of the pattern.
+4. Inner Loop: Controls the columns of the pattern.
+5. Multiplication Operator (*): Used to calculate the product of row and column numbers.
+6. printf() Function: Used to display the multiplication results.
+7. Newline Character (\n): Moves the cursor to the next line after each row.

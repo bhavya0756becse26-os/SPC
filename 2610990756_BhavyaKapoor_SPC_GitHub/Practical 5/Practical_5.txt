@@ -1,0 +1,19 @@
+Subject: Structured Programming Concepts (26CSE0105)
+Student Name: Bhavya Kapoor
+Roll No.: 2610990756
+Group: G-9
+Practical No.: 5
+File(s) Included: Practical_5.c
+
+Aim:
+Declare variables of different types(int, float, char) and constants. Assign values and print them. Experiment with naming conventions and scope.
+
+Concepts Used / Relevant Details:
+1. Variables and their declaration.
+2. Data Types (int, float, char).
+3. Variable Initialization and Assignment.
+4. Constants using the const keyword.
+5. Naming Conventions for Variables.
+6. printf() Function for displaying values.
+7. Format Specifiers (%d, %f, %c).
+8. Scope of Variables.

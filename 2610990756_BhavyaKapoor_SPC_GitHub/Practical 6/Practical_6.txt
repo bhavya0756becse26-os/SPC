@@ -1,0 +1,18 @@
+Subject: Structured Programming Concepts (26CSE0105)
+Student Name: Bhavya Kapoor
+Roll No.: 2610990756
+Group: G-9
+Practical No.: 6
+File(s) Included: Practical_6.c
+
+Aim:
+Write a program to demonstrate different data types and type modifiers. Print sizes using sizeof() and perform sample arithmetic operations.
+
+Concepts Used / Relevant Details:
+1. Basic Data Types (int, float, char, double).
+2. Type Modifiers (short, long, signed, unsigned).
+3. sizeof() Operator to find the size of data types.
+4. Variable Declaration and Initialization.
+5. Arithmetic Operators (+, -, *, /).
+6. printf() Function to display output.
+7. Format Specifiers (%d, %f, %c,%zu).

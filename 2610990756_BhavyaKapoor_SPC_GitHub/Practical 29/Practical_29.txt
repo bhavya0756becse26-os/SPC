@@ -1,0 +1,22 @@
+Subject: Structured Programming Concepts (26CSE0105)
+Student Name: Bhavya Kapoor
+Roll No.: 2610990756
+Group: G-9
+Practical No.: 29
+File(s) Included: Practical_29.c
+
+Aim:
+Implement in C to store the information of five employees using both concepts i.e. array of structure and array within structure.
+
+Concepts Used / Relevant Details:
+1. Structure: A user-defined data type that groups different types of variables under one
+name.
+2. struct Keyword: Used to declare a structure in C.
+3. Array of Structures: Used to store information of multiple employees using a single
+array.
+4. Array within Structure: An array declared as a member inside a structure.
+5. Structure Members: Variables declared inside a structure, such as employee ID, name,
+and salary.
+6. Dot (.) Operator: Used to access individual members of a structure.
+7. Nested Loops: Used to access and process array elements when required.
+8. printf() and scanf(): Used to display and accept employee information.

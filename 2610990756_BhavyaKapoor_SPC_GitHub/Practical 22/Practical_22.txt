@@ -1,0 +1,22 @@
+Subject: Structured Programming Concepts (26CSE0105)
+Student Name: Bhavya Kapoor
+Roll No.: 2610990756
+Group: G-9
+Practical No.: 22
+File(s) Included: Practical_22.c
+
+Aim:
+Create a program to store marks of students in an array, calculate total, average, and find highest/lowest marks. Also implement a 2D array for matrix addition.
+
+Concepts Used / Relevant Details:
+1. Array: A collection of elements of the same data type stored in consecutive mem ory
+locations.
+2. One-Dimensional Array: Used to store student marks in a single list.
+3. Two-Dimensional Array: Used to store data in rows and columns, like a matrix.
+4. Array Index: Specifies the position of an element in an array. Indexing starts from 0.
+5. for Loop: Used to access and process array elements.
+6. Total and Average: Total is the sum of all marks, and average is the total divided by the
+number of students.
+7. Highest and Lowest: Found by comparing the elements of the array.
+8. Matrix Addition: Addition of corresponding elements of two matrices of the same
+dimensions.

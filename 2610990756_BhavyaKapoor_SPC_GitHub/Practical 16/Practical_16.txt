@@ -1,0 +1,19 @@
+Subject: Structured Programming Concepts (26CSE0105)
+Student Name: Bhavya Kapoor
+Roll No.: 2610990756
+Group: G-9
+Practical No.: 16
+File(s) Included: Practical_16.c
+
+Aim:
+Write a program to print the following star patterns: (a) left-aligned triangle of 6 rows, (b) right-aligned triangle of 6 rows.
+
+Concepts Used / Relevant Details:
+1. Nested Loops: A loop inside another loop is used to print patterns.
+2. for Loop: Used to repeat statements for a specified number of iterations.
+3. Outer Loop: Controls the number of rows in the pattern.
+4. Inner Loop: Controls the number of stars and spaces printed in each row.
+5. printf() Function: Used to print stars and spaces on the screen.
+6. Newline Character (\n): Moves the cursor to the next line after each row.
+7. Loop Initialization and Increment: Used to control the execution of loops.
+.

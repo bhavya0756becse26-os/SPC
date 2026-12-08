@@ -1,0 +1,22 @@
+Subject: Structured Programming Concepts (26CSE0105)
+Student Name: Bhavya Kapoor
+Roll No.: 2610990756
+Group: G-9
+Practical No.: 26
+File(s) Included: Practical_26.c
+
+Aim:
+Implement a structure for student details. Store multiple students in an array and display their information.
+
+Concepts Used / Relevant Details:
+1. Structure: A user-defined data type in C that groups different types of variables
+under one name.
+2. struct Keyword: Used to declare a structure in C.
+3. Array of Structures: Used to store information of multiple students using a single
+array.
+4. Structure Members: Variables declared inside a structure, such as roll number,
+name, and marks.
+5. Dot (.) Operator: Used to access individual members of a structure.
+6. for Loop: Used to take input and display information of multiple students.
+7. scanf(): Used to accept student details from the user.
+8. printf(): Used to display student information.

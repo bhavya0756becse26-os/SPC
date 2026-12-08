@@ -1,0 +1,21 @@
+Subject: Structured Programming Concepts (26CSE0105)
+Student Name: Bhavya Kapoor
+Roll No.: 2610990756
+Group: G-9
+Practical No.: 21
+File(s) Included: Practical_21.c
+
+Aim:
+Experiment with auto, static, register, and extern variables.
+
+Concepts Used / Relevant Details:
+1. Storage Classes: Define the scope, lifetime, and storage characteristics of variables in
+C.
+2. auto: The default storage class for local variables. Its value is not retained between
+function calls.
+3. static: Retains its value between function calls throughout the execution of the program.
+4. register: Suggests storing a variable in a CPU register for faster ac cess. The compiler
+may ignore this request.
+5. extern: Declares a global variable that is defined elsewhere in the program.
+6. Scope: Determines where a variable can be accessed.
+7. Lifetime: Determines how long a variable exists during program execution.

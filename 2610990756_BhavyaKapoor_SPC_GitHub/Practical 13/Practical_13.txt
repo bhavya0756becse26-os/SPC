@@ -1,0 +1,20 @@
+Subject: Structured Programming Concepts (26CSE0105)
+Student Name: Bhavya Kapoor
+Roll No.: 2610990756
+Group: G-9
+Practical No.: 13
+File(s) Included: Practical_13.c
+
+Aim:
+Create a program to count the digits in a number and then print the reverse of the number also.
+
+Concepts Used / Relevant Details:
+1. while Loop: Used to repeat statements until the given condition becomes false.
+2. Modulo Operator (%): Used to extract the last digit of a number.
+3. Integer Division (/): Used to remove the last digit of a number.
+4. Digit Counting: Incrementing a counter variable for every digit.
+5. Number Reversal: Constructing the reverse by multiplying the current reverse by 10
+and adding the extracted digit.
+6. Temporary Variable: Used to preserve the original number during processing.
+7. printf() Function: Used to display the output.
+8. scanf() Function: Used to accept input from the user.

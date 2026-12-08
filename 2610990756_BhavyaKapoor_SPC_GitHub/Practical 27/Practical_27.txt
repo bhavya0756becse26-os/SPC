@@ -1,0 +1,21 @@
+Subject: Structured Programming Concepts (26CSE0105)
+Student Name: Bhavya Kapoor
+Roll No.: 2610990756
+Group: G-9
+Practical No.: 27
+File(s) Included: Practical_27.c
+
+Aim:
+Create a program to add two distances in inch & feet using the concept of structures.
+
+Concepts Used / Relevant Details:
+1. Structure: A user-defined data type used to group different types of variables under one
+name.
+2. struct Keyword: Used to declare a structure in C.
+3. Structure Members: Variables declared inside a structure, such as feet and inches.
+4. Dot (.) Operator: Used to access individual members of a structure.
+5. Structure Variables: Variables created using a structure to store distance values.
+6. Addition: Used to add the feet and inches of two distances.
+7. Carry: When inches reach 12 or more, they are converted into feet because 1 foot = 12
+inches.
+8. printf() and scanf(): Used to display and accept distance values.

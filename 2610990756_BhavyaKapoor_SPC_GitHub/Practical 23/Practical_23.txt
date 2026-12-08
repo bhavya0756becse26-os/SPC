@@ -1,0 +1,20 @@
+Subject: Structured Programming Concepts (26CSE0105)
+Student Name: Bhavya Kapoor
+Roll No.: 2610990756
+Group: G-9
+Practical No.: 23
+File(s) Included: Practical_23.c
+
+Aim:
+Practice while an array of integers is given, find all duplicates in the array.
+
+Concepts Used / Relevant Details:
+1. Array: A collection of elements of the same data type stored in consecutive memory
+locations.
+2. One-Dimensional Array: Used to store multiple integer values in a single list.
+3. Nested Loops: Used to compare each array element with the remaining elements.
+4. for Loop: Used to traverse the array elements.
+5. if Statement: Used to check whether two elements are equal.
+6. Duplicate Elements: Elements that appear more than once in an array.
+7. Flag Variable: Used to identify whether a duplicate element has been found.
+8. printf(): Used to display duplicate elements on the screen.

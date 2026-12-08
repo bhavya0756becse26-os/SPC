@@ -1,0 +1,18 @@
+Subject: Structured Programming Concepts (26CSE0105)
+Student Name: Bhavya Kapoor
+Roll No.: 2610990756
+Group: G-9
+Practical No.: 18
+File(s) Included: Practical_18_a.c, Practical_18_b.c, Practical_18_c.c
+
+Aim:
+Write programs for: (a) printing first 10 Fibonacci numbers, (b) sum of even numbers till N, (c) use break/continue/goto in a loop.
+
+Concepts Used / Relevant Details:
+1. Fibonacci Series: A sequence in which each term is the sum of the previous two terms.
+2. for Loop: Used to execute a block of statements repeatedly.
+3. Even Numbers: Numbers divisible by 2 with remainder 0.
+4. break Statement: Terminates the loop immediately.
+5. continue Statement: Skips the current iteration and moves to the next iteration.
+6. goto Statement: Transfers program control to a labelled statement.
+7. printf(): Used to display output on the screen.

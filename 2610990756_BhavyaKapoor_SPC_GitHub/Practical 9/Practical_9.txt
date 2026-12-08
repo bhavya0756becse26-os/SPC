@@ -1,0 +1,19 @@
+Subject: Structured Programming Concepts (26CSE0105)
+Student Name: Bhavya Kapoor
+Roll No.: 2610990756
+Group: G-9
+Practical No.: 9
+File(s) Included: Practical_9.c
+
+Aim:
+Write a program to evaluate each of the following equations: (i) V = u + at, (ii) S = ut + (1/2)at^2, (iii) T = 2*a + sqrt(b) + 9c, (iv) H = sqrt(b^2 + p^2).
+
+Concepts Used / Relevant Details:
+1. Variable Declaration and Initialization.
+2. Arithmetic Operators (+, -, *, /).
+3. Mathematical Expressions in C.
+4. Use of the math.h Header File.
+5. sqrt() Function to calculate Square Root.
+6. printf() Function to display results.
+7. scanf() Function to accept user input.
+8. Use of Float Data Type for Decimal Values.

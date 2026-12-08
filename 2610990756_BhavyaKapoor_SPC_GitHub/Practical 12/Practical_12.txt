@@ -1,0 +1,20 @@
+Subject: Structured Programming Concepts (26CSE0105)
+Student Name: Bhavya Kapoor
+Roll No.: 2610990756
+Group: G-9
+Practical No.: 12
+File(s) Included: Practical_12.c
+
+Aim:
+Create a program to check a number is Armstrong or not using for loop.
+
+Concepts Used / Relevant Details:
+1. Armstrong Number: A number is an Armstrong number if the sum of its digits, each
+raised to the power of the total number of digits, is equal to the original number.
+2. for Loop: Used to repeat statements for a specified number of iterations.
+3. Modulo Operator (%): Used to extract the last digit of a number.
+4. Integer Division (/): Used to remove the last digit of a number.
+5. Temporary Variable: Used to preserve the original number while extracting digits.
+6. Nested for Loop: Used to calculate the power of each digit.
+7. if-else Statement: Used to check whether the number is an Armstrong number.
+8. printf() and scanf(): Used to accept input and display the result.

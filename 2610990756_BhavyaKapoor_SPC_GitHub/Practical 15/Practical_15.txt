@@ -1,0 +1,20 @@
+Subject: Structured Programming Concepts (26CSE0105)
+Student Name: Bhavya Kapoor
+Roll No.: 2610990756
+Group: G-9
+Practical No.: 15
+File(s) Included: Practical_15.c
+
+Aim:
+Write the following programs using switch case statement: (i) To check that an input alphabet is vowel or consonant. (ii) To check whether a number is positive, negative or zero.
+
+Concepts Used / Relevant Details:
+1. switch-case Statement: Used to execute a particular block of code based on the value
+of an expression.
+2. case Keyword: Defines different possible cases in a switch statement.
+3. break Statement: Terminates the switch block after executing a matching case.
+4. default Keyword: Executes when none of the specified cases match.
+5. Character Data Type: Used to store an alphabet.
+6. Relational Operators: Used to compare a number with zero.
+7. if-else Statement: Used to validate whether the entered character is an alphabet.
+8. scanf() and printf(): Used to accept input and display results.
